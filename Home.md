@@ -1,7 +1,3 @@
-# Creating a project wiki page for a project like React involves organizing and summarizing its key technical and general characteristics. Here's how you could structure the wiki page, pulling information from the [React GitHub repository](https://github.com/facebook/react) and its documentation.
-
----
-
 # **React Project Wiki**
 
 ## **Overview**
