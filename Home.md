@@ -31,6 +31,13 @@ React is an open-source JavaScript library for building user interfaces. Maintai
 - **Package Manager**: npm, Yarn
 
 ---
+##**General Info**
+
+https://docs.google.com/document/d/1KLzRHvLZUgY6zwJd5PTqasuEqEj3QU4RjP__fvrQwdQ/edit?usp=sharing
+
+##**Class Diagram**
+
+
 
 ## **General Characteristics**
 
