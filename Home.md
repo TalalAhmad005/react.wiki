@@ -1,4 +1,4 @@
-Creating a project wiki page for a project like React involves organizing and summarizing its key technical and general characteristics. Here's how you could structure the wiki page, pulling information from the [React GitHub repository](https://github.com/facebook/react) and its documentation.
+# Creating a project wiki page for a project like React involves organizing and summarizing its key technical and general characteristics. Here's how you could structure the wiki page, pulling information from the [React GitHub repository](https://github.com/facebook/react) and its documentation.
 
 ---
 
@@ -31,15 +31,15 @@ React is an open-source JavaScript library for building user interfaces. Maintai
 - **Package Manager**: npm, Yarn
 
 ---
-##**General Info**
+# **General Info**
 
 https://docs.google.com/document/d/1KLzRHvLZUgY6zwJd5PTqasuEqEj3QU4RjP__fvrQwdQ/edit?usp=sharing
 
-##**Class Diagram**
+# **Class Diagram**
 
 
 
-## **General Characteristics**
+## # **General Characteristics**
 
 ### **Purpose**
 React simplifies the development of complex user interfaces by focusing on the component-based development model.
