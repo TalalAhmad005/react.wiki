@@ -33,7 +33,7 @@ https://docs.google.com/document/d/1KLzRHvLZUgY6zwJd5PTqasuEqEj3QU4RjP__fvrQwdQ/
 
 # **Class Diagram**
 
-
+https://docs.google.com/document/d/1k3MeECZPELWFSmIgT-0JCPE25c6Ad2EAb3HoyHCz48c/edit?tab=t.0
 
 ## # **General Characteristics**
 
